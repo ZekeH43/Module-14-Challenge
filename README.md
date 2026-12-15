@@ -19,6 +19,16 @@ The project runs offline from the original CSV. It **does not place trades**. Th
 
 ![Historical holdout results with stated modeling assumptions](reports/example/equity.svg)
 
+**Holdout results** (639 observations, January 2020 to January 2021, after choosing the model on 2019 validation data):
+
+| Model | Accuracy | Balanced accuracy | Net return | Max drawdown |
+| --- | ---: | ---: | ---: | ---: |
+| SVC baseline | 43.04% | 50.00% | -29.64% | -44.97% |
+| AdaBoost (selected on validation) | 58.06% | 52.83% | +65.95% | -14.71% |
+| Always-long benchmark | 56.96% | 50.00% | +31.63% | -30.01% |
+
+AdaBoost was chosen by validation balanced accuracy (50.89%) before the holdout was scored. It stayed long about 88% of the time, so most of its return comes from market direction rather than from a reliable predictive edge.
+
 The [evaluation report](reports/example/README.md) explains the measured results, including why the selected model's validation score offers limited evidence of predictive ability. It also identifies a month-long observation gap at the holdout boundary.
 
 ## Quick start
@@ -125,4 +135,4 @@ The evaluation design deliberately changes: candidates use a common validation y
 
 Duplicate checkpoints are removed. The original main CSV is unchanged, and a distinct CSV found in a checkpoint folder is preserved under `Starter_Code/Resources/archive/`. See [DATA.md](docs/DATA.md).
 
-For interview preparation, work through [WALKTHROUGH.md](docs/WALKTHROUGH.md) and explain the fixes and assumptions in your own words. The project demonstrates programming and evaluation practices; it does not demonstrate a production trading system.
+[WALKTHROUGH.md](docs/WALKTHROUGH.md) traces one run through the code. The project demonstrates programming and evaluation practices; it does not demonstrate a production trading system.
