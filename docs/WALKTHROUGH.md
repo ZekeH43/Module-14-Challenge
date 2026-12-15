@@ -1,6 +1,6 @@
-# Learn to explain the project
+# Code walkthrough
 
-Run the [README](../README.md) example, open the notebook, and trace one request through these files. Be able to explain the calculations yourself before using them as interview examples.
+Run the [README](../README.md) example, open the notebook, and trace one request through these files.
 
 ## Follow the code
 
@@ -30,9 +30,7 @@ The feature-timing test changes the current and future prices and verifies that 
 - A long-to-short reversal has turnover `abs(-1 - 1) = 2`. At 5 basis points per unit, its modeled cost is `0.001`, or 0.1%.
 - If equity falls from its starting value of `1` to `0.9`, the drawdown is 10% even when that is the first scored observation.
 
-## Interview practice
-
-Explain these without reading the implementation:
+## Design questions
 
 - Why does pandas align by labels, and how did that break the old prediction table?
 - Why fit a scaler on training data only? How does a pipeline help?
@@ -41,12 +39,10 @@ Explain these without reading the implementation:
 - Why can high returns coexist with weak classification performance?
 - What do irregular timestamps and the 50-row training window prevent you from claiming?
 
-Describe the educational starter-code origin and the portions you have personally studied, modified, and tested. The evidence here is a reproducible software experiment, not a claim of independent financial research or a production bot.
 
-## Manageable extensions
+## Possible extensions
 
 1. Add a lagged percentage-return feature and a test proving it cannot read future prices.
 2. Implement several walk-forward evaluation folds, keeping parameter selection inside the earlier data of each fold.
 3. Compare cost assumptions in separate output directories and explain which metrics change.
 
-Make one change at a time, update its documentation, and keep the current example as a reproducible reference.
