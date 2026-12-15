@@ -1,6 +1,6 @@
 # Machine-Learning Trading Analysis
 
-[![Python checks](https://github.com/ZekeH43/Module-14-Challenge/actions/workflows/python-checks.yml/badge.svg)](https://github.com/ZekeH43/Module-14-Challenge/actions/workflows/python-checks.yml)
+[![Python checks](https://github.com/ZekeH43/ml-trading-classifier/actions/workflows/python-checks.yml/badge.svg)](https://github.com/ZekeH43/ml-trading-classifier/actions/workflows/python-checks.yml)
 
 An educational Python project comparing support-vector classification (SVC) and AdaBoost on historical price observations. It demonstrates chronological evaluation, feature engineering, consistent preprocessing, indexed pandas calculations, and regression testing.
 
@@ -36,8 +36,8 @@ The [evaluation report](reports/example/README.md) explains the measured results
 Requirements: Git and **Python 3.11, 3.12 or 3.13**. No API credentials are needed.
 
 ```bash
-git clone https://github.com/ZekeH43/Module-14-Challenge.git
-cd Module-14-Challenge
+git clone https://github.com/ZekeH43/ml-trading-classifier.git
+cd ml-trading-classifier
 ```
 
 **Windows PowerShell:**
