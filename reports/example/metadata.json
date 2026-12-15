@@ -102,10 +102,10 @@
     "The historical holdout is not new live data or evidence of future profitability"
   ],
   "versions": {
-    "python": "3.12.14",
-    "numpy": "2.3.5",
-    "pandas": "2.2.3",
-    "scikit-learn": "1.8.0",
-    "matplotlib": "3.10.8"
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
   }
 }

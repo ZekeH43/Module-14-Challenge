@@ -33,7 +33,7 @@ The [evaluation report](reports/example/README.md) explains the measured results
 
 ## Quick start
 
-Requirements: Git and **Python 3.11 or 3.12**. No API credentials are needed.
+Requirements: Git and **Python 3.11, 3.12 or 3.13**. No API credentials are needed.
 
 ```bash
 git clone https://github.com/ZekeH43/Module-14-Challenge.git
@@ -125,7 +125,7 @@ python -m pytest -q
 python scripts/check_notebook.py
 ```
 
-GitHub Actions runs the checks and a fresh-kernel notebook execution on Python 3.11 and 3.12. The execution script saves its notebook copy under `artifacts/notebooks/`, leaving the source unchanged.
+GitHub Actions runs the checks and a fresh-kernel notebook execution on Python 3.11, 3.12 and 3.13. The execution script saves its notebook copy under `artifacts/notebooks/`, leaving the source unchanged.
 
 ## What changed from the original assignment
 
